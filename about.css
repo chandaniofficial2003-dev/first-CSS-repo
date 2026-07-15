@@ -1,0 +1,141 @@
+/*Main SECTION AND DIVS CLASS*/
+
+.about-info {
+    width: 100%;
+    max-width: 800px;
+    margin: 60px auto;
+    padding: 0 20px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 40px;
+}
+
+/*FIRST DIV CLASS*/
+
+.intro {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+/*SECOND  DIV CLASS 4 IMAGES*/
+
+.details {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    justify-content: space-between;
+
+    padding: 15px 10px;
+
+    gap: 25px;
+    width: 100%;
+    max-width: 1000px;
+    margin: 30px auto 0 auto;
+    overflow: visible;
+}
+
+/*THIRD  DIV CLASS LAST PARAGRAPHS*/
+
+.purpose {
+    width: 100%;
+    max-width: 650px;
+    text-align: center;
+}
+
+/*FIRST DIV  H1 H2 IMAGS LAST  CLASS LAST PARAGRAPHS*/
+
+.head {
+    font-size: 2.5rem;
+    color: #0f172a;
+    margin-bottom: 10px;
+}
+
+
+.intro-heading {
+    font-size: 1.6rem;
+    color: #2563eb;
+    margin-bottom: 25px;
+}
+
+.main-logo {
+    width: 100%;
+    max-width: 280px;
+    height: auto;
+    aspect-ratio: 1 / 1;
+    border-radius: 15px;
+    border: 4px solid #2563eb;
+    object-fit: cover;
+    margin-bottom: 25px;
+}
+
+
+.intro-text {
+    font-size: 16px;
+    color: #4b5563;
+    line-height: 1.6;
+    max-width: 650px;
+}
+
+
+/*SECOND DIVS CLASSS FOR IAMGES*/
+
+
+.about-skill-icon-img {
+    width: 200px;
+    height: 200px;
+    flex-shrink: 0;
+    aspect-ratio: 1 / 1;
+
+    object-fit: contain;
+    padding: 15px;
+    border-radius: 12px;
+    box-sizing: border-box;
+
+    background-color: #F8fafc;
+    border: 2px solid #e2e8f0;
+    transition: transform 0.2s ease;
+}
+
+.about-skill-icon-img:hover {
+    transform: scale(1.15);
+    border-color: #2563eb;
+}
+
+
+/*LAST PARAGRAPH*/
+
+.more-text {
+    font-size: 15px;
+    color: #6b7280;
+    line-height: 1.6;
+}
+
+/*MEDIA QUERY*/
+@media (max-width:600px) {
+    .about-info {
+        margin: 30px auto;
+        gap: 25px;
+    }
+
+    .head {
+        font-size: 1.9rem;
+    }
+
+    .intro-heading {
+        font-size: 1.3rem;
+    }
+
+    .main-logo {
+        max-width: 220px;
+    }
+
+    .intro-text,
+    .more-text {
+        font-size: 14.5px;
+    }
+}

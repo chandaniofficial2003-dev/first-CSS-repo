@@ -1,0 +1,145 @@
+.project-display-main {
+    width: 100%;
+    max-width: 950px;
+    padding: 0px 20px;
+    box-sizing: border-box;
+    margin: 50px auto;
+
+
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+
+
+.project-title-box {
+    text-align: center;
+    margin-bottom: 40px;
+
+}
+
+
+.project-main-title {
+
+    color: #6b7280;
+    font-size: 2.5rem;
+    font-weight: 700;
+    text-shadow: 2px 1px 1px rgba(0, 0, 0, 0.15);
+}
+
+/* this is Second line*/
+.projet-card-row {
+    width: 100%;
+    background-color: #ffffff;
+    border: 2px solid #89b7f3;
+    border-radius: 12px;
+    padding: 20px 25px;
+
+
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 25px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.6);
+}
+
+.projet-text {
+    flex: 1;
+    font-size: 15.5px;
+    color: #4b5563;
+    line-height: 1.6;
+    letter-spacing: 0.3px;
+}
+
+
+.project-image-wrapper {
+    position: relative;
+    width: 200px;
+    height: 150px;
+    flex-shrink: 0;
+}
+
+.project-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 8px;
+    border: 2px solid #2563eb;
+}
+
+.star-logo {
+    position: absolute;
+    top: -10px;
+    right: -10px;
+
+    width: 38px;
+    height: 38px;
+    background-color: #ffffff;
+    border: 2px solid hsl(221, 83%, 53%);
+    padding: 4px;
+    border-radius: 50%;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+
+}
+
+/** second line code**/
+
+
+.second-card {
+
+    width: 100%;
+    background-color: #ffffff;
+    border: 2px solid #89b7f3;
+    
+    border-radius: 12px;
+    padding: 20px 25px;
+
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 25px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.6);
+}
+
+.second-card .project-text {
+
+    font-size: 15px;
+    color: #4b5563;
+    line-height: 1.6;
+    letter-spacing: 0.3px;
+    flex: 1;
+
+}
+
+.second-card .project-image-container {
+    position: relative;
+    width: 200px;
+    height: 150px;
+    flex-shrink: 0;
+}
+
+.second-card .project-main-img {
+    width: 100%;
+    height: 100%;
+    border-radius: 8px;
+    object-fit: cover;
+    border: 2px solid #2563eb;
+}
+
+
+.second-card .project-star-logo {
+
+    position: absolute;
+    top: -10px;
+    left: -10px;
+    right: auto;
+
+
+    width: 38px;
+    height: 38px;
+    background-color: #ffffff;
+    border: 2px solid #2563eb;
+    border-radius: 50%;
+    padding: 4px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}

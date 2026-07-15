@@ -1,0 +1,89 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: system-ui;
+}
+
+
+:root {
+    --blue: blue;
+    --gray: gray;
+    --white: white;
+    --nav-bg: #f7f9fc;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: 20px auto;
+    padding: 20px 40px;
+    background: var(--nav-bg);
+
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.2);
+}
+
+.logo {
+    width: 160px;
+    height: 90px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.list {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+.list a {
+    text-decoration: none;
+    color: var(--blue);
+    font-weight: 600;
+}
+
+.list a.active {
+    color: var(--blue);
+}
+
+.contact-btn {
+    background: var(--blue);
+    color: white;
+    padding: 12px 20px;
+    border-radius: 8px;
+    text-decoration: none;
+}
+
+.contact-btn:hover {
+    transition: 0.3s;
+    background: #003d99;
+}
+
+@media (max-width:768px) {
+    .logo {
+        width: 120px;
+        height: 70px;
+    }
+}
+
+@media (max-width: 768px) {
+    .header {
+        flex-direction: column;
+        text-align: center;
+    }
+}
+
+@media (max-width:768px) {
+    .header {
+        flex-direction: column;
+    }
+}
+
+.list a:hover{
+     color:#1a73e8;
+    text-shadow: 0 0 6px rgba(0, 61, 153, 0.3);
+}
+

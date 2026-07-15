@@ -1,0 +1,179 @@
+.contat-section {
+
+    width: 100%;
+    max-width: 950px;
+    margin: 80px auto;
+    padding: 0 20px;
+    box-sizing: border-box;
+    display: flex;
+    justify-content: center;
+}
+
+
+.contact-card-container {
+    width: 100%;
+    max-width: 450px;
+    background-color: #ffffff;
+    border: 2px solid #e2e8f0;
+    border-radius: 20px;
+    padding: 40px 30px;
+    align-items: center;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+
+    transition: all 0.5s cubic-bezier(0.25, 1, 0.5, 1);
+    overflow: hidden;
+    position: relative;
+}
+
+.my-personal-infro,
+.meassage-form {
+    opacity: 0;
+    visibility: hidden;
+    height: 0;
+    transform: translateY(20px);
+    transition: all 0.4s ease;
+
+}
+
+
+.contact-card-container::before {
+    content: "hover to Contact Me";
+    font-size: 20px;
+    font-weight: 700;
+    color: #2563eb;
+    letter-spacing: 1px;
+    display: block;
+    padding: 20px 0;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+
+.contact-card-container:hover {
+    max-width: 850px;
+    padding: 40px;
+    border-color: #2563eb;
+    box-shadow: 0 20px 40px rgba(37, 99, 235, 0.12);
+    display: flex;
+    flex-direction: row;
+    gap: 40px;
+    text-align: left;
+}
+
+
+
+.contact-card-container:hover::before {
+    display: none;
+}
+
+
+.contact-card-container:hover .my-personal-infro,
+.contact-card-container:hover .meassage-form {
+    opacity: 1;
+    visibility: visible;
+    height: auto;
+    transform: translateY(0);
+}
+
+.my-personal-infro {
+    flex: 1;
+    border-right: 1px solid #e2e8f0;
+    padding-right: 20px;
+}
+
+.infro-heading {
+    font-size: 22px;
+    color: #4b5563;
+    margin-bottom: 25px;
+    letter-spacing: 0.5px;
+}
+
+.infro-block {
+    margin-bottom: 20px;
+}
+
+.lable-text {
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    color: #2563eb;
+    font-weight: 700;
+    display: block;
+    margin-bottom: 4px;
+}
+
+.value-text {
+    font-size: 16px;
+    color: #1a1a1a;
+    font-weight: 600;
+}
+
+.meassage-form {
+    flex: 1.2;
+    display: flex;
+    flex-direction: column;
+}
+
+.meassage-lable {
+    font-size: 14px;
+    color: #4b5563;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+.meassage-input {
+    width: 100%;
+    height: 120px;
+    padding: 12px;
+    border: 2px solid #cbd5e1;
+    border-radius: 8px;
+    background-color: #f8fafc;
+    font-size: 15px;
+    color: #1a1a1a;
+    resize: none;
+    box-sizing: border-box;
+    transition: all 0.3s ease;
+    margin-bottom: 20px;
+}
+
+.meassage-input:focus {
+    outline: none;
+    border-color: #2563eb;
+    background-color: #ffffff;
+    box-shadow: 0 0 0 4px rgba(37, 99, 235, 0.8);
+}
+
+
+.meassage-sumbit-btn {
+    width: 100%;
+    padding: 14px;
+    background-color: #2563eb;
+    color: #ffffff;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+
+}
+
+.meassage-sumbit-btn:hover {
+    background-color: #1d4ed8;
+}
+
+@media (max-width:768px) {
+    .contact-card-container:hover {
+        flex-direction: column;
+        gap: 30px;
+        max-width: 450px;
+    }
+
+    .my-personal-infro {
+        border-right: none;
+        border-bottom: 1px solid #e2e8f0;
+        padding-right: 0;
+        padding-bottom: 20px;
+    }
+
+}
